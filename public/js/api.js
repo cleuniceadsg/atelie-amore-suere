@@ -13,10 +13,24 @@ const ApiService = {
     }
   ],
 
+  /* Bloco original para servidor Node.js (mantido comentado)
   async buscarProdutos() {
     try {
       const resposta = await fetch(`${CONFIG.apiBaseUrl}/produtos`);
       if (!resposta.ok) throw new Error('Falha na API');
+      return await resposta.json();
+    } catch (erro) {
+      console.warn('Usando catálogo local de contingência:', erro.message);
+      return this.produtosFallback;
+    }
+  },
+  */
+
+  // Novo bloco para leitura direta no GitHub Pages
+  async buscarProdutos() {
+    try {
+      const resposta = await fetch('produtos.json');
+      if (!resposta.ok) throw new Error('Falha ao carregar produtos.json');
       return await resposta.json();
     } catch (erro) {
       console.warn('Usando catálogo local de contingência:', erro.message);
