@@ -21,13 +21,13 @@
   },
   {
     "id": "UNI-01",
-    "nome": "Conjunto Uniforme Corporativo / Jaleco",
+    "nome": "Camiseta Uniforme Escolar / Camiseta Pólo",
     "familia": "Uniformes",
-    "descricao": "Uniforme profissional personalizado com opção de bordado da logomarca.",
-    "tecido": "Gabardine / Oxfordine",
+    "descricao": "Uniforme do Colégio José Gomes do Amaral.",
+    "tecido": "Malha Viscose",
     "tamanhos": "PP ao EXG",
     "preco": "Sob consulta",
-    "imagem": "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=800&q=80"
+    "imagem": "img/camisetapolo.jpg"
   },
   {
     "id": "VES-01",
