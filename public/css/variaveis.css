@@ -1,0 +1,17 @@
+:root {
+  --cor-fundo: #faf6f2;
+  --cor-superficie: #ffffff;
+  --cor-primaria: #7a1c24;       /* Bordô inspirado na etiqueta */
+  --cor-primaria-hover: #5c1319;
+  --cor-secundaria: #6b4423;     /* Marrom artesanal */
+  --cor-destaque-rosa: #d98292;
+  --cor-texto: #2e2421;
+  --cor-texto-suave: #6e5d57;
+  --cor-borda: #e6d8ce;
+  --cor-whatsapp: #25d366;
+  --cor-whatsapp-hover: #1ebe5d;
+
+  --raio-borda: 12px;
+  --sombra-card: 0 4px 14px rgba(74, 42, 32, 0.08);
+  --largura-maxima: 1180px;
+}

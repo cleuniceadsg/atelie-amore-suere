@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ateliê Amore Suere — Costura Artesanal & Sob Medida</title>
+  <link rel="stylesheet" href="css/variaveis.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/componentes.css" />
+  <link rel="stylesheet" href="css/contato.css" />
+</head>
+<body>
+  <!-- HEADER COM A FOTO DO ATELIÊ -->
+  <header class="site-header">
+    <div class="header-banner">
+      <img src="img/header-atelie.jpg" alt="Etiqueta Ateliê Amore Suere" />
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- CAMPO DE PESQUISA -->
+    <section class="barra-pesquisa" aria-label="Pesquisar produtos">
+      <div class="campo-busca-wrapper">
+        <input
+          type="search"
+          id="input-pesquisa"
+          placeholder="Buscar peça, tecido ou código (ex: camiseta, uniforme, algodão)..."
+          autocomplete="off"
+        />
+        <button type="button" id="btn-limpar-busca" title="Limpar pesquisa" hidden>✕</button>
+      </div>
+    </section>
+
+    <!-- 5 BOTÕES DE FAMÍLIA DE PRODUTOS -->
+    <!-- DEFINIÇÃO DO ÍCONE DE AGULHA COM LINHA (REUTILIZÁVEL) -->
+    <svg width="0" height="0" style="position: absolute;" aria-hidden="true">
+      <symbol id="icone-agulha-linha" viewBox="0 0 24 24">
+        <!-- Corpo da agulha com furo vazado -->
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M18.32 3.92a1.25 1.25 0 0 1 1.76 1.76L4.2 19.8 18.32 3.92Zm-1.3 2.38-2.54 2.54a.48.48 0 0 0 .68.68l2.54-2.54a.48.48 0 0 0-.68-.68Z"
+        />
+        <!-- Linha fina passando pelo furo da agulha -->
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.35"
+          stroke-linecap="round"
+          d="M13.8 5.8c.8-.2 1.6 1 2.3 2.1 1.7 2.3 5.4 3.3 3.5 6.7-1.6 2.8-7.4.6-8.8 3.6-.7 1.5.8 2.8 2.7 2.4"
+        />
+      </symbol>
+    </svg>
+
+    <!-- 5 BOTÕES DE FAMÍLIA DE PRODUTOS -->
+    <nav class="filtros-familia" aria-label="Famílias de produtos">
+      <button type="button" class="btn-familia ativo" data-familia="Todos">
+        <svg class="icone-agulha" aria-hidden="true"><use href="#icone-agulha-linha" /></svg>
+        <span class="texto-familia">Todos</span>
+      </button>
+
+      <button type="button" class="btn-familia" data-familia="Camisetas">
+        <svg class="icone-agulha" aria-hidden="true"><use href="#icone-agulha-linha" /></svg>
+        <span class="texto-familia">Camisetas</span>
+      </button>
+
+      <button type="button" class="btn-familia" data-familia="Calças">
+        <svg class="icone-agulha" aria-hidden="true"><use href="#icone-agulha-linha" /></svg>
+        <span class="texto-familia">Calças</span>
+      </button>
+
+      <button type="button" class="btn-familia" data-familia="Uniformes">
+        <svg class="icone-agulha" aria-hidden="true"><use href="#icone-agulha-linha" /></svg>
+        <span class="texto-familia">Uniformes</span>
+      </button>
+
+      <button type="button" class="btn-familia" data-familia="Vestidos & Saias">
+        <svg class="icone-agulha" aria-hidden="true"><use href="#icone-agulha-linha" /></svg>
+        <span class="texto-familia">Vestidos & Saias</span>
+      </button>
+    </nav>
+
+    <!-- VIEW-PANEL DE APRESENTAÇÃO DOS PRODUTOS -->
+    <section class="view-panel" aria-live="polite">
+      <div class="view-panel-topo">
+        <h2 id="titulo-categoria">Todas as Peças</h2>
+        <span id="contador-resultados">0 itens</span>
+      </div>
+      <div id="grid-produtos" class="grid-produtos"></div>
+    </section>
+
+    <!-- SEÇÃO DE CONTATO -->
+    <section id="secao-contato" class="secao-contato">
+      <div class="contato-info">
+        <h2>Faça sua Encomenda ou Orçamento</h2>
+        <p>Produzimos peças sob medida, uniformes profissionais e coleções exclusivas com acabamento artesanal.</p>
+        <a id="link-whatsapp-direto" href="#" target="_blank" rel="noopener" class="btn-whatsapp-grande">
+          Conversar pelo WhatsApp
+        </a>
+      </div>
+
+      <form id="form-contato" class="form-contato">
+        <div class="campo-form">
+          <label for="contato-nome">Seu Nome *</label>
+          <input type="text" id="contato-nome" required placeholder="Ex: Maria Silva" />
+        </div>
+        <div class="campo-form">
+          <label for="contato-telefone">Seu WhatsApp / Telefone</label>
+          <input type="tel" id="contato-telefone" placeholder="(42) 99999-9999" />
+        </div>
+        <div class="campo-form">
+          <label for="contato-familia">Família de Interesse</label>
+          <select id="contato-familia">
+            <option value="Camisetas">Camisetas</option>
+            <option value="Calças">Calças</option>
+            <option value="Uniformes">Uniformes</option>
+            <option value="Vestidos & Saias">Vestidos & Saias</option>
+            <option value="Outro / Sob Medida">Outro / Sob Medida</option>
+          </select>
+        </div>
+        <div class="campo-form">
+          <label for="contato-mensagem">Detalhes do Pedido *</label>
+          <textarea id="contato-mensagem" rows="3" required placeholder="Descreva modelo, quantidade ou medidas desejadas..."></textarea>
+        </div>
+        <div class="acoes-form">
+          <button type="submit" class="btn-primario">Enviar pelo WhatsApp</button>
+          <button type="button" id="btn-enviar-site" class="btn-secundario">Registrar no Site</button>
+        </div>
+        <p id="status-contato" class="status-contato" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- MODAL / VIEW-PANEL AMPLIADO DA PEÇA -->
+  <div id="modal-produto" class="modal-overlay" hidden>
+    <div class="modal-conteudo" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button type="button" id="btn-fechar-modal" class="btn-fechar-modal" aria-label="Fechar">✕</button>
+      <div class="modal-corpo">
+        <div class="modal-imagem-box">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-detalhes">
+          <span id="modal-familia" class="badge-familia"></span>
+          <h3 id="modal-titulo"></h3>
+          <p id="modal-codigo" class="codigo-peca"></p>
+          <p id="modal-descricao" class="descricao-peca"></p>
+          <ul class="lista-specs">
+            <li><strong>Tecido:</strong> <span id="modal-tecido"></span></li>
+            <li><strong>Tamanhos:</strong> <span id="modal-tamanhos"></span></li>
+            <li><strong>Valor:</strong> <span id="modal-preco"></span></li>
+          </ul>
+          <a id="modal-btn-whatsapp" href="#" target="_blank" rel="noopener" class="btn-whatsapp-grande">
+            Encomendar esta peça no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a id="fab-whatsapp" href="#" target="_blank" rel="noopener" class="fab-whatsapp" title="Falar no WhatsApp">
+    WhatsApp
+  </a>
+
+  <footer class="site-footer">
+    <p>© 2026 Ateliê Amore Suere — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- SCRIPTS MODULARES -->
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/filtros.js"></script>
+  <script src="js/render-catalogo.js"></script>
+  <script src="js/render-modal.js"></script>
+  <script src="js/contato.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

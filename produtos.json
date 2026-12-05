@@ -1,0 +1,52 @@
+[
+  {
+    "id": "CAM-01",
+    "nome": "Camiseta Básica Algodão Pima",
+    "familia": "Camisetas",
+    "descricao": "Modelagem confortável com acabamento reforçado na gola e costura dupla.",
+    "tecido": "100% Algodão Pima",
+    "tamanhos": "P, M, G, GG",
+    "preco": "Sob consulta",
+    "imagem": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "CAL-01",
+    "nome": "Calça Alfaiataria Cintura Alta",
+    "familia": "Calças",
+    "descricao": "Corte reto elegante com pregas frontais, bolsos laterais e caimento impecável.",
+    "tecido": "Crepe Alfaiataria",
+    "tamanhos": "36 ao 46 / Sob medida",
+    "preco": "Sob consulta",
+    "imagem": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "UNI-01",
+    "nome": "Conjunto Uniforme Corporativo / Jaleco",
+    "familia": "Uniformes",
+    "descricao": "Uniforme profissional personalizado com opção de bordado da logomarca.",
+    "tecido": "Gabardine / Oxfordine",
+    "tamanhos": "PP ao EXG",
+    "preco": "Sob consulta",
+    "imagem": "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "VES-01",
+    "nome": "Vestido Midi Floral Artesanal",
+    "familia": "Vestidos & Saias",
+    "descricao": "Peça exclusiva confeccionada sob medida com detalhe delicado na cintura.",
+    "tecido": "Viscose Premium",
+    "tamanhos": "Sob medida",
+    "preco": "Sob consulta",
+    "imagem": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "CAM-02",
+    "nome": "Camiseta Polo Personalizada",
+    "familia": "Camisetas",
+    "descricao": "Ideal para eventos, equipes e uso casual com ótimo caimento.",
+    "tecido": "Malha Piquet",
+    "tamanhos": "P, M, G, GG",
+    "preco": "Sob consulta",
+    "imagem": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=800&q=80"
+  }
+]
