@@ -48,5 +48,15 @@
     "tamanhos": "P, M, G, GG",
     "preco": "Sob consulta",
     "imagem": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=800&q=80"
-  }
+  },
+  {
+    "id": "CAM-03",
+    "nome": "Camiseta Gola V",
+    "familia": "Camisetas",
+    "descricao": "Ideal para eventos, equipes e uso casual com ótimo caimento.",
+    "tecido": "Malha Piquet",
+    "tamanhos": "P, M, G, GG",
+    "preco": "Sob consulta",
+    "imagem": "public/img/camisetagolav.jpg"
+  } 
 ]
