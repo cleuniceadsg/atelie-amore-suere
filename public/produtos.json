@@ -30,6 +30,16 @@
     "imagem": "img/camisetapolo.jpg"
   },
   {
+   "id": "UNI-02",
+    "nome": "Calça de Uniforme Escolar",
+    "familia": "Uniformes",
+    "descricao": "Uniforme do Colégio José Gomes do Amaral.",
+    "tecido": "Malha Poliéster",
+    "tamanhos": "PP ao EXG",
+    "preco": "Sob consulta",
+    "imagem": "img/calcadeuniforme.jpg"
+  },
+  {
     "id": "VES-01",
     "nome": "Vestido de Festa Longo",
     "familia": "Vestidos & Saias",
