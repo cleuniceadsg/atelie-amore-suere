@@ -31,13 +31,13 @@
   },
   {
     "id": "VES-01",
-    "nome": "Vestido Midi Floral Artesanal",
+    "nome": "Vestido de Festa Longo",
     "familia": "Vestidos & Saias",
     "descricao": "Peça exclusiva confeccionada sob medida com detalhe delicado na cintura.",
     "tecido": "Viscose Premium",
     "tamanhos": "Sob medida",
     "preco": "Sob consulta",
-    "imagem": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80"
+    "imagem": "img/vestido.jpg"
   },
   {
     "id": "CAM-02",
